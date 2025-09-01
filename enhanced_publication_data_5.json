@@ -1,0 +1,1797 @@
+[
+    {
+    "source": "Scopus",
+    "scopus_id": "105009598983",
+    "title": "Market dynamics and E-commerce satisfaction in China's aquatic food sector: Machine learning and data insights",
+    "publication_name": "Aquaculture",
+    "doi": "10.1016/j.aquaculture.2025.742904",
+    "publication_date": "2026-10-30",
+    "citation_count": 0,
+    "abstract": "China's growing demand for aquatic foods driven by the rapid expansion of e-commerce is reshaping global seafood markets and influencing the broader sustainable food system. This transformation is altering domestic market dynamics and creating new challenges and opportunities in international trade sustainable supply chains and market competitiveness. This study investigates production trends import reliance and consumer e-commerce satisfaction in the aquatic food market with a focus on implications for sustainable supply chain policy and management. By employing supervised machine learning technique Support Vector Machines (SVM), along with Latent Dirichlet Allocation (LDA) Mann-Whitney U test and logistic regression the study uncovers critical insights into consumer preferences including the factors driving e-commerce satisfaction and supply chain dynamics such as the impact of product freshness and delivery efficiency. The study highlights the growing reliance on imports in China's aquatic food market despite expanding domestic production. Fresh and frozen products particularly crustaceans and finfish consistently receive higher consumer satisfaction on e-commerce platforms primarily due to their quality and freshness. Domestic producers face increasing pressure to meet these high standards particularly in freshness quality control and delivery efficiency. The findings point to challenges in meeting consumer expectations and suggest opportunities for policy interventions to enhance the competitiveness of domestic aquatic food products. The research highlights the transformative role of e-commerce platforms in shaping China's aquatic food market providing actionable insights for policymakers producers and e-commerce stakeholders to navigate emerging trends improve supply chain efficiency and meet evolving consumer demands.",
+    "keywords": [
+        "Seafood",
+        "markets E-commerce",
+        "satisfaction Consumer",
+        "preferences Supply",
+        "chain dynamics Sustainable",
+        "consumption Import",
+        "reliance"
+    ],
+    "subject_areas": [
+        {
+            "name": "Biology",
+            "level": 0
+        },
+        {
+            "name": "China",
+            "level": 2
+        }
+    ],
+    "authors": [
+        {
+            "name": "Mausam Budhathoki",
+            "affiliation_principale": "Department of Food Science, University of Copenhagen, Rolighedsvej 26, 1958 Frederiksberg C, Denmark"
+        },
+        {
+            "name": "Lincen Li",
+            "affiliation_principale": "National Demonstration Center for Experimental Fisheries Science Education, Shanghai Ocean University, Shanghai 201306, China"
+        },
+        {
+            "name": "Hao Xu",
+            "affiliation_principale": "National Demonstration Center for Experimental Fisheries Science Education, Shanghai Ocean University, Shanghai 201306, China",
+            "affiliation_multiples": [
+                {
+                    "institution_1": "National Demonstration Center for Experimental Fisheries Science Education, Shanghai Ocean University, Shanghai 201306, China",
+                    "institution_2": "Centre for Research on Environmental Ecology and Fish Nutrition of the Ministry of Agriculture, Shanghai Ocean University, Shanghai 201306, China",
+                    "institution_3": "China-ASEAN \"The Belt and Road\" Joint Laboratory of Mariculture Technology, Shanghai Ocean University, Shanghai 201306, China"
+                }
+            ]
+        },
+        {
+            "name": "Wenbo Zhang",
+            "affiliation_principale": "National Demonstration Center for Experimental Fisheries Science Education, Shanghai Ocean University, Shanghai 201306, China",
+            "affiliation_multiples": [
+                {
+                    "institution_1": "National Demonstration Center for Experimental Fisheries Science Education, Shanghai Ocean University, Shanghai 201306, China",
+                    "institution_2": "Centre for Research on Environmental Ecology and Fish Nutrition of the Ministry of Agriculture, Shanghai Ocean University, Shanghai 201306, China",
+                    "institution_3": "China-ASEAN \"The Belt and Road\" Joint Laboratory of Mariculture Technology, Shanghai Ocean University, Shanghai 201306, China"
+                }
+            ]
+        },
+        {
+            "name": "Xuzhou Ma",
+            "affiliation_principale": "National Demonstration Center for Experimental Fisheries Science Education, Shanghai Ocean University, Shanghai 201306, China"
+        },
+        {
+            "name": "Sujita Pandey",
+            "affiliation_principale": "Department of Food Science, University of Copenhagen, Rolighedsvej 26, 1958 Frederiksberg C, Denmark"
+        },
+        {
+            "name": "Marianne Thomsen",
+            "affiliation_principale": "Department of Food Science, University of Copenhagen, Rolighedsvej 26, 1958 Frederiksberg C, Denmark"
+        }
+    ],
+    "affiliations": [
+        {
+            "institution": "Department of Food Science, University of Copenhagen, Rolighedsvej 26, 1958 Frederiksberg C, Denmark",
+            "country": "Denmark",
+            "scopus_affiliation_id": null
+        },
+        {
+            "institution": "National Demonstration Center for Experimental Fisheries Science Education, Shanghai Ocean University, Shanghai 201306, China",
+            "country": "China",
+            "scopus_affiliation_id": null
+        },
+        {
+            "institution": "Centre for Research on Environmental Ecology and Fish Nutrition of the Ministry of Agriculture, Shanghai Ocean University, Shanghai 201306, China",
+            "country": "China",
+            "scopus_affiliation_id": null
+        },
+        {
+            "institution": "China-ASEAN \"The Belt and Road\" Joint Laboratory of Mariculture Technology, Shanghai Ocean University, Shanghai 201306, China",
+            "country": "China",
+            "scopus_affiliation_id": null
+        }
+    ]
+},
+    {
+        "source": "Scopus",
+        "scopus_id": "105008955231",
+        "title": "Enhanced deep OC-SORT with YOLOv8-seg for robust fry tracking and behavior analysis in aquaculture",
+        "publication_name": "Aquaculture",
+        "doi": "10.1016/j.aquaculture.2025.742887",
+        "publication_date": "2026-10-30",
+        "citation_count": 0,
+        "abstract": "Fast and accurate detection and tracking of fry (newly hatched fish) are critical for improving aquaculture efficiency and product quality. While multi-object tracking (MOT) algorithms have become effective for fry behavior analysis, they often struggle with occlusions, rapid movements, and maintaining consistent identities due to the small size and similar appearance of fry. To address these limitations, we propose an innovative method that combines detection, segmentation, and multi-object tracking. Our approach utilizes an improved YOLOv8-seg algorithm for detection and segmentation, enhanced with the STA attention mechanism, CFP centralized feature pyramid, and GSConv lightweight convolution technology. We augment Deep OC-SORT with a novel Segmentation-Enhanced Trajectory Interpolation method for multi-object tracking. This method incorporates mask-guided centroid interpolation, contour interpolation, and occlusion-aware adjustment, significantly improving tracking consistency during occlusions and rapid movements. The experimental results demonstrate that the improved YOLOv8-seg algorithm achieved detection accuracy on par with the original model while improving speed by 10 % and attained a mean average precision (mAP) of 94.3 % in fry segmentation, surpassing the original YOLOv8 algorithm by 1.8 %. The enhanced Deep OC-SORT tracking method attained 74.3 % MOTA with significantly reduced ID switches, outperforming common SOTA tracking algorithms (e.g., Deep SORT, OC-SORT, ByteTrack) and ensuring reliable individual fry tracking over time. In addition, we conducted a temperature control experiment studying the behavioral responses of Micropterus salmoides fry under different temperature conditions, providing a robust foundation for improved aquaculture management strategies.",
+        "keywords": [],
+        "subject_areas": [
+            {
+                "name": "Biology",
+                "level": 0
+            },
+            {
+                "name": "Aquaculture",
+                "level": 3
+            },
+            {
+                "name": "sort",
+                "level": 2
+            },
+            {
+                "name": "Fishery",
+                "level": 1
+            }
+        ],
+        "authors": [
+            {
+                "name": "Chenli Xi",
+                "affiliation_principale": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic Biotechnology Co., LTD, South China Normal University, Guangzhou 510631, China"
+            },
+            {
+                "name": "Meng Cui",
+                "affiliation_principale": "Centre for Vision, Speech and Signal Processing (CVSSP), University of Surrey, Guildford GU2 7XH, UK"
+            },
+            {
+                "name": "Jingtao Yin",
+                "affiliation_principale": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic Biotechnology Co., LTD, South China Normal University, Guangzhou 510631, China",
+                        "institution_2": "Guangdong-Macao Joint Laboratory for Aquaculture Breeding Development and Innovation, Guangdong Provincial Engineering Technology Research Center for Environmentally-Friendly Aquaculture, South China Normal University, Guangzhou 510631, China"
+                    }
+                ]
+            },
+            {
+                "name": "Hao Gu",
+                "affiliation_principale": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic Biotechnology Co., LTD, South China Normal University, Guangzhou 510631, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic Biotechnology Co., LTD, South China Normal University, Guangzhou 510631, China",
+                        "institution_2": "Guangdong-Macao Joint Laboratory for Aquaculture Breeding Development and Innovation, Guangdong Provincial Engineering Technology Research Center for Environmentally-Friendly Aquaculture, South China Normal University, Guangzhou 510631, China"
+                    }
+                ]
+            },
+            {
+                "name": "Ting Ouyang",
+                "affiliation_principale": "Guangzhou Panyu district agricultural technology extension service station, Guangzhou 511430, China"
+                
+                
+            },
+            {
+                "name": "Juan Feng",
+                "affiliation_principale": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic Biotechnology Co., LTD, South China Normal University, Guangzhou 510631, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic Biotechnology Co., LTD, South China Normal University, Guangzhou 510631, China",
+                        "institution_2": "Guangdong-Macao Joint Laboratory for Aquaculture Breeding Development and Innovation, Guangdong Provincial Engineering Technology Research Center for Environmentally-Friendly Aquaculture, South China Normal University, Guangzhou 510631, China"
+                    }
+                ]
+            },
+            {
+                "name": "Lihua Zeng",
+                "affiliation_principale": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic Biotechnology Co., LTD, South China Normal University, Guangzhou 510631, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic Biotechnology Co., LTD, South China Normal University, Guangzhou 510631, China",
+                        "institution_2": "Guangdong-Macao Joint Laboratory for Aquaculture Breeding Development and Innovation, Guangdong Provincial Engineering Technology Research Center for Environmentally-Friendly Aquaculture, South China Normal University, Guangzhou 510631, China"
+                    }
+                ]
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Centre for Vision, Speech and Signal Processing (CVSSP), University of Surrey, Guildford GU2 7XH, UK",
+                "country": "United Kingdom",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Institute of Modern Aquaculture Science and Engineering (IMASE), School of Life Sciences, Guangzhou Panyu South China Normal University Aquatic Biotechnology Co., LTD, South China Normal University, Guangzhou 510631, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Guangzhou Panyu district agricultural technology extension service station, Guangzhou 511430, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Guangdong-Macao Joint Laboratory for Aquaculture Breeding Development and Innovation, Guangdong Provincial Engineering Technology Research Center for Environmentally-Friendly Aquaculture, South China Normal University, Guangzhou 510631, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009014040",
+        "title": "Health, microbiota, and water quality analysis: A case study in a commercial recirculating aquaculture system for yellowtail kingfish (Seriola lalandi).",
+        "publication_name": "Aquaculture",
+        "doi": "10.1016/j.aquaculture.2025.742851",
+        "publication_date": "2026-10-30",
+        "citation_count": 0,
+        "abstract": "This study describes the temporal and spatial dynamics of microbiota composition, water quality parameters and fish health status in a commercial Recirculating Aquaculture System (RAS) for yellowtail kingfish (Seriola lalandi) spanning from April to November 2021. Water quality was effectively controlled, with key parameters such as CO2, pH, temperature, nitrogen compounds and hydrogen sulfide (H2S) consistently maintained within safety thresholds reported in the literature. Microbiota composition was analyzed in various fish tissues and RAS components using 16S rRNA gene amplicon sequencing. The predominant genera in RAS samples (tank water, tank wall biofilm, biofilter biofilm, and denitrification unit) included Erythrobacter, Glaciecola, and Nitrospira. In contrast, fish tissue samples (gills, intestine, and skin) were mainly colonized by Aliivibrio, Pseudomonas, and an uncultured genus from the Mycoplasmataceae family. Cluster analysis revealed similarities in bacterial composition between tank water and external fish tissues (skin and gills), with variations over time corresponding to changes in water parameters. Digital PCR assays were developed to target specific fish pathogens such as Vibrio harveyi, Vibrio anguillarum, and Photobacterium damselae piscicida, revealing low or undetectable pathogen levels throughout most of the monitoring period. In tank water, these species showed the highest concentration in August and September. A Multiparametric Semi-quantitative Scoring System (MSSS) was developed for histological examination of gills, intestine, liver, spleen, and kidney. Increased inflammation coincided with higher pathogen presence in the water. However, no clinical signs of vibriosis or pasteurellosis were detected, indicating overall good fish health and a robust immune system. This integrated approach - combining innovative pathogen-specific digital PCR assays, MSSS histological scoring and microbiota profiling offers a valuable framework for monitoring fish health and optimizing production quality in kingfish farming within RAS environments.",
+        "keywords": ["RAS","Microbiota","Histology","Fish health","Sustainable aquaculture"],
+        "subject_areas": [
+            {
+                "name": "Biology",
+                "level": 0
+            },
+            {
+                "name": "Aquaculture",
+                "level": 3
+            },
+            {
+                "name": "Fishery",
+                "level": 1
+            }
+        ],
+        "authors": [
+            {
+                "name": "Katerina Loufi",
+                "affiliation_principale": "Department of Biology, University of Patras, Rio Achaias, Greece"
+            },
+            {
+                "name": "Julia Hassa",
+                "affiliation_principale": "Center for Biotechnology (CeBiTec), Bielefeld University, Germany",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Center for Biotechnology (CeBiTec), Bielefeld University, Germany",
+                        "institution_2": "Medical School East Westphalia-Lippe, Bielefeld University, Germany"
+                    }
+                ]
+            },
+            {
+                "name": "Eric Hernández",
+                "affiliation_principale": "Blue Revolution Center, InfiniteSea GmbH, Völklingen, Germany"
+            },
+            {
+                "name": "Marit Stormoen",
+                "affiliation_principale": "Department of Production Animal Clinical Sciences, Norwegian University of Life Sciences, Ås, Norway"
+            },
+            {
+                "name": "Deni Ribičić",
+                "affiliation_principale": "Department of Aquaculture, SINTEF Ocean AS, Trondheim, Norway"
+            },
+            {
+                "name": "Stamatios Kapasakis",
+                "affiliation_principale": "Department of Biotechnology and Food Science, Norwegian University of Science and Technology, Trondheim, Norway"
+            },
+            {
+                "name": "Tobias Busche",
+                "affiliation_principale": "Center for Biotechnology (CeBiTec), Bielefeld University, Germany",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Center for Biotechnology (CeBiTec), Bielefeld University, Germany",
+                        "institution_2": "Medical School East Westphalia-Lippe, Bielefeld University, Germany"
+                    }
+                ]
+            },
+            {
+                "name": "Jörn Kalinowski",
+                "affiliation_principale": "Center for Biotechnology (CeBiTec), Bielefeld University, Germany"
+            },
+            {
+                "name": "Pavlos Makridis",
+                "affiliation_principale": "Department of Biology, University of Patras, Rio Achaias, Greece"
+                
+            },
+            {
+                "name": "Roman Netzer",
+                "affiliation_principale": "Department of Production Animal Clinical Sciences, Norwegian University of Life Sciences, Ås, Norway"
+            },
+            {
+                "name": "Elia Ciani",
+                "affiliation_principale": "Department of Production Animal Clinical Sciences, Norwegian University of Life Sciences, Ås, Norway",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Department of Production Animal Clinical Sciences, Norwegian University of Life Sciences, Ås, Norway",
+                        "institution_2": "Aquaculture and Hydrobiology Unit, Edmund Mach Foundation, San Michele all'Adige, Trento, Italy"
+                    }
+                ]
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Department of Production Animal Clinical Sciences, Norwegian University of Life Sciences, Ås, Norway",
+                "country": "Norway",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Biology, University of Patras, Rio Achaias, Greece",
+                "country": "Greece",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Center for Biotechnology (CeBiTec), Bielefeld University, Germany",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Aquaculture, SINTEF Ocean AS, Trondheim, Norway",
+                "country": "Norway",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Aquaculture and Hydrobiology Unit, Edmund Mach Foundation, San Michele all'Adige, Trento, Italy",
+                "country": "Italy",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Biotechnology and Food Science, Norwegian University of Science and Technology, Trondheim, Norway",
+                "country": "Norway",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Medical School East Westphalia-Lippe, Bielefeld University, Germany",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Blue Revolution Center, InfiniteSea GmbH, Völklingen, Germany",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            }
+            
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009633515",
+        "title": "Succession patterns, environmental connections, and assembly mechanisms of gut microbiota in the giant freshwater prawn (Macrobrachium rosenbergii) across lifespan",
+        "publication_name": "Aquaculture",
+        "doi": "10.1016/j.aquaculture.2025.742927",
+        "publication_date": "2026-10-30",
+        "citation_count": 0,
+        "abstract": "The ecological succession patterns and assembly mechanisms governing gut microbiome dynamics during aquatic host ontogeny remain underexplored, particularly regarding environmental connectivity and habitat transitions. Using the giant freshwater prawn (Macrobrachium rosenbergii) as a model, we surveyed gut microbiota dynamics from egg to adult across 16 developmental stages through brackish-to-freshwater transition over 140 days, using 16S RNA gene amplicon sequencing. Results revealed distinct alpha diversity patterns characterized by U-shaped during larviculture and unimodal during pond culture. Random forest identified 11 life-stage-associated microbial biomarkers (e.g., Chthoniobacteraceae enriched in juveniles) functionally linked to nutrient acquisition. SourceTracker analysis demonstrated limited acquisition from environmental sources (water: 0.1–18.6 %; sediment: 0.1–3.2 %) when incorporating prior-stage gut microbiota as the internal source. Gut microbial colonization exhibited pulsed-attenuation dynamics with four distinct bacterioplankton recruitment pulses (Zoea I, VI, XI, juvenile) followed by gradual attenuation, highlighting critical windows for probiotic intervention. Community assembly processes transitioned from homogenizing dispersal during the early stages (Zoea I-III) to homogeneous selection during the mid-late stages (Zoea VI-XII), with habitat transition significantly influencing successional patterns. These findings provide comprehensive insights into prawn gut microbiota assembly mechanisms by integrating host development, environmental sources, and habitat transitions.",
+        "keywords": [],
+        "subject_areas": [
+            {
+                "name": "Macrobrachium rosenbergii",
+                "level": 3
+            },
+            {
+                "name": "Biology",
+                "level": 0
+            },
+            {
+                "name": "Prawn",
+                "level": 2
+            },
+            {
+                "name": "Ecological succession",
+                "level": 2
+            },
+            {
+                "name": "Gut flora",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "Songbao Zou",
+                "affiliation_principale": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_2": "Key Laboratory of Fish Health and Nutrition of Zhejiang Province, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_3": "Huzhou Key Laboratory of Aquatic Product Quality Improvement and Processing Technology, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China"
+                     
+                    }
+                ]
+            },
+            {
+                "name": "Yao Zheng",
+                "affiliation_principale": "Key Laboratory of Integrated Rice-Fish Farming Ecology, Ministry of Agriculture and Rural Affairs, Freshwater Fisheries Research Center (FFRC), Chinese Academy"
+            },
+            {
+                "name": "Julin Yuan",
+                "affiliation_principale": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_2": "Key Laboratory of Fish Health and Nutrition of Zhejiang Province, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_3": "Huzhou Key Laboratory of Aquatic Product Quality Improvement and Processing Technology, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China"
+                    }
+                ]
+            },
+            {
+                "name": "Meng Ni",
+                "affiliation_principale": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_2": "Key Laboratory of Fish Health and Nutrition of Zhejiang Province, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_3": "Huzhou Key Laboratory of Aquatic Product Quality Improvement and Processing Technology, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China"
+                    }
+                ]
+            },
+            {
+                "name": "Mei Liu",
+                "affiliation_principale": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_2": "Key Laboratory of Fish Health and Nutrition of Zhejiang Province, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_3": "Huzhou Key Laboratory of Aquatic Product Quality Improvement and Processing Technology, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China"
+                    }
+                ]
+            },
+            {
+                "name": "Dan Zhou",
+                "affiliation_principale": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_2": "Key Laboratory of Fish Health and Nutrition of Zhejiang Province, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_3": "Huzhou Key Laboratory of Aquatic Product Quality Improvement and Processing Technology, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China"
+                    }
+                ]
+            },
+            {
+                "name": "Qiang Gao",
+                "affiliation_principale": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_2": "Key Laboratory of Fish Health and Nutrition of Zhejiang Province, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                        "institution_3": "Huzhou Key Laboratory of Aquatic Product Quality Improvement and Processing Technology, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China"
+                    }
+                ]
+            },
+            {
+                "name": "Mingfeng Deng",
+                "affiliation_principale": "College of Animal Science and Technology, Yangtze University, Jingzhou 434020, Hubei, China"
+                
+            },
+            {
+                "name": "Ruichen Wang",
+                "affiliation_principale": "College of Animal Science and Technology, Yangtze University, Jingzhou 434020, Hubei, China"
+            },
+            {
+                "name": "Xin Zhang",
+                "affiliation_principale": "Huzhou University, School of Life Sciences, Huzhou 313000, Zhejiang, China"
+                
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Key Laboratory of Healthy Freshwater Aquaculture, Ministry of Agriculture and Rural Affairs, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Key Laboratory of Integrated Rice-Fish Farming Ecology, Ministry of Agriculture and Rural Affairs, Freshwater Fisheries Research Center (FFRC), Chinese Academy of Fishery Sciences (CAFS), Wuxi 214081, Jiangsu, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "College of Animal Science and Technology, Yangtze University, Jingzhou 434020, Hubei, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Huzhou University, School of Life Sciences, Huzhou 313000, Zhejiang, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Key Laboratory of Fish Health and Nutrition of Zhejiang Province, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Huzhou Key Laboratory of Aquatic Product Quality Improvement and Processing Technology, Zhejiang Institute of Freshwater Fisheries, Huzhou 313001, Zhejiang, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009457539",
+        "title": "Combining Hermetia illucens and Tenebrio molitor meals in diets for European seabass: Effects on growth, nutrient utilisation, intestinal morphology and muscle quality",
+        "publication_name": "Aquaculture",
+        "doi": "10.1016/j.aquaculture.2025.742899",
+        "publication_date": "2026-10-30",
+        "citation_count": 0,
+        "abstract": "This study explored the potential of an insect meal (IM) mixture of black soldier fly larvae (BSFL) and yellow mealworms (YMs) to substitute 3% (diet IM3), 25% (diet IM25) and 50% (diet IM50) of the fishmeal (FM) protein in a control diet (CTRL; 15% FM) for European seabass (Dicentrarchus labrax) juveniles. The four diets were isoproteic and isolipidic and were tested in triplicate in a recirculating aquaculture system with water at 22 °C and 35 ppt salinity, under a 12 h light/12 h dark photoperiod. After a 75-day feeding period, the fish growth performance, nutrient utilisation, intestinal morphology, muscle fatty acid profile and antioxidant capacity were evaluated. The diets containing IM ensured similar growth (DGI = 2.0) and feed efficiency (FCR = 1.0–1.1) to CTRL. Moreover, they promoted comparable nitrogen and energy retention efficiencies (38–40% and 44–47%). However, fish fed with the IM diets presented 20–27% lower faecal phosphorus losses than the control group. Anterior intestine integrity was maintained in all fish, but those fed IM50 displayed longer villi than the control. The muscle fatty acid profile of IM-fed fish also resembled that of the control, with 364–405 mg EPA + DHA per 100 g of fillet. IM25 and IM50 promoted higher lauric acid deposition in the muscle, and the muscle of fish fed with IM50 presented the highest oxygen radical absorbance capacity, suggesting higher antioxidant capacity. Overall, the study shows that the IM mixture can be an adequate protein source for seabass juveniles, also offering functional benefits.",
+        "keywords": ["Alternative protein source","Black soldier fly larva","Dicentrarchus labrax","Insect meal","Yellow mealworm"],
+        "subject_areas": [
+            {
+                "name": "Hermetia illucens",
+                "level": 3
+            },
+            {
+                "name": "Biology",
+                "level": 0
+            }
+        ],
+        "authors": [
+            {
+                "name": "Rafaela S. Costa",
+                "affiliation_principale": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal",
+                        "institution_2": "CIIMAR/CIMAR LA, Centro Interdisciplinar de Investigação Marinha e Ambiental, Universidade do Porto, Terminal de Cruzeiros do Porto de Leixões, 4450-208 Matosinhos, Portugal"
+                    }
+                ]
+            },
+            {
+                "name": "Ana Basto",
+                "affiliation_principale": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal",
+                        "institution_2": "CIIMAR/CIMAR LA, Centro Interdisciplinar de Investigação Marinha e Ambiental, Universidade do Porto, Terminal de Cruzeiros do Porto de Leixões, 4450-208 Matosinhos, Portugal"
+                    }
+                ]
+            },
+            {
+                "name": "Marta Monteiro",
+                "affiliation_principale": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal",
+                        "institution_2": "CIIMAR/CIMAR LA, Centro Interdisciplinar de Investigação Marinha e Ambiental, Universidade do Porto, Terminal de Cruzeiros do Porto de Leixões, 4450-208 Matosinhos, Portugal"
+                    }
+                ]
+            },
+            {
+                "name": "Bia Pinho",
+                "affiliation_principale": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal"
+            },
+            {
+                "name": "Tiago Sá",
+                "affiliation_principale": "CIIMAR/CIMAR LA, Centro Interdisciplinar de Investigação Marinha e Ambiental, Universidade do Porto, Terminal de Cruzeiros do Porto de Leixões, 4450-208 Matosinhos, Portugal"
+            },
+            {
+                "name": "Marisa V. Santos",
+                "affiliation_principale": "Thunder Foods S.A., Santarém, Portugal"
+            },
+            {
+                "name": "Daniel Murta",
+                "affiliation_principale": "Thunder Foods S.A., Santarém, Portugal",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Thunder Foods S.A., Santarém, Portugal",
+                        "institution_2": "Ingredient Odyssey S.A. - EntoGreen, Santarém, Portugal",
+                        "institution_3": "CiiEM - Centro de Investigação Interdisciplinar Egas Moniz, Campus Universitário, Caparica, Portugal"
+                    }
+                ]
+            },
+            {
+                "name": "Johan W. Schramas",
+                "affiliation_principale": "Aquaculture and Fisheries Group, Wageningen University and Research, Wageningen, the Netherlands"
+                
+            },
+            {
+                "name": "Luisa M.P. Valente",
+                "affiliation_principale": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal",
+                        "institution_2": "CIIMAR/CIMAR LA, Centro Interdisciplinar de Investigação Marinha e Ambiental, Universidade do Porto, Terminal de Cruzeiros do Porto de Leixões, 4450-208 Matosinhos, Portugal"
+                    }
+                ]
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Instituto de Ciências Biomédicas Abel Salazar, Universidade do Porto, Rua de Jorge Viterbo Ferreira 228, 4050-313 Porto, Portugal",
+                "country": "Portugal",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Aquaculture and Fisheries Group, Wageningen University and Research, Wageningen, the Netherlands",
+                "country": "Netherlands",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "CIIMAR/CIMAR LA, Centro Interdisciplinar de Investigação Marinha e Ambiental, Universidade do Porto, Terminal de Cruzeiros do Porto de Leixões, 4450-208 Matosinhos, Portugal",
+                "country": "Portugal",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Thunder Foods S.A., Santarém, Portugal",
+                "country": "Portugal",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Ingredient Odyssey S.A. - EntoGreen, Santarém, Portugal",
+                "country": "Portugal",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "CiiEM - Centro de Investigação Interdisciplinar Egas Moniz, Campus Universitário, Caparica, Portugal",
+                "country": "Portugal",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009696130",
+        "title": "Enhancements in cotton fiber length phenotyping and optimization of weighted gene co-expression network analysis through fiber elongation rate metrics",
+        "publication_name": "New Crops",
+        "doi": "10.1016/j.ncrops.2025.100080",
+        "publication_date": "2026-10-01",
+        "citation_count": 0,
+        "abstract": "Cotton fiber length is a crucial attribute that significantly affects yarn production and fabric quality, making it a primary focus in cotton breeding efforts. Both current and previous studies have indicated a lack of correlation between fiber length and gene expression dynamics, underscoring the importance of phenotyping fiber elongation. Traditional methods for measuring fiber length, however, tend to be impractical and labor-intensive, particularly for developing fibers that are fragile and prone to twisting. In this study, we present an innovative phenotyping method to measure the elongation of developing cotton fibers. Our key findings reveal a strong linear relationship between the total volume of fiber bundles and fiber length. This relationship allows for the straightforward estimation of the linear correlation coefficient from the final fiber length and the final volume of the fiber bundle within a boll. Upon measuring both the fiber bundle volume and fiber length, we discovered that their growth dynamics were well-represented by a logistic curve. Additionally, the expression dynamics of several newly identified genes demonstrated a significant positive correlation with the rate of fiber elongation. This research marks an important advancement in quantifying gene expression dynamics and fiber elongation. We believe that measuring the elongation of developing fibers will greatly accelerate the development of high-quality cotton varieties and enhance our understanding of plant developmental biology.",
+        "keywords": ["Cotton","Fiber length","Elongation","Growth","Logistic function"],
+        "subject_areas": [
+            {
+                "name": "Elongation",
+                "level": 3
+            },
+            {
+                "name": "Fiber",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "Leidi Liu",
+                "affiliation_principale": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China",
+                        "institution_2": "College of Agriculture, Henan University, Kaifeng 475004, China"
+                    }
+                ]
+            },
+            {
+                "name": "Cheng Li",
+                "affiliation_principale": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China"
+            },
+            {
+                "name": "Feng Hu",
+                "affiliation_principale": "International School of Technology, Henan University, Kaifeng 475004, China"
+            },
+            {
+                "name": "Jingzhe Zhao",
+                "affiliation_principale": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China"
+            },
+            {
+                "name": "Roshan Zameer",
+                "affiliation_principale": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China"
+            },
+            {
+                "name": "Jingyao Li",
+                "affiliation_principale": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China"
+            },
+            {
+                "name": "Chengde Yu",
+                "affiliation_principale": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China"
+            },
+            {
+                "name": "Huazhong Shi",
+                "affiliation_principale": "Department of Chemistry and Biochemistry, Texas Tech University, Lubbock 79409, USA"
+            },
+            {
+                "name": "Zhifang Li",
+                "affiliation_principale": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China"
+                
+            },
+            {
+                "name": "Chun-Peng Song",
+                "affiliation_principale": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China"
+            },
+            {
+                "name": "Yongjun Li",
+                "affiliation_principale": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China",
+                        "institution_2": "College of Agriculture, Henan University, Kaifeng 475004, China"
+                    }
+                ]
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Department of Chemistry and Biochemistry, Texas Tech University, Lubbock 79409, USA",
+                "country": "United States",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "National Key Laboratory of Cotton Bio-breeding and Integrated Utilization, School of Life Sciences, Henan University, Kaifeng 475004, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "College of Agriculture, Henan University, Kaifeng 475004, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "International School of Technology, Henan University, Kaifeng 475004, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+
+    {
+        "source": "Scopus",
+        "scopus_id": "105008718274",
+        "title": "Artificial Intelligence-assisted Endoscopy and Examiner Confidence: A Study on Human–Artificial Intelligence Interaction in Barrett's Esophagus (With Video)",
+        "publication_name": "DEN Open",
+        "doi": "10.1002/deo2.70150",
+        "publication_date": "2026-04-01",
+        "citation_count": 0,
+        "abstract": "Objective: Despite high stand-alone performance, studies demonstrate that artificial intelligence (AI)-supported endoscopic diagnostics often fall short in clinical applications due to human-AI interaction factors. This video-based trial on Barrett's esophagus aimed to investigate how examiner behavior, their levels of confidence, and system usability influence the diagnostic outcomes of AI-assisted endoscopy.",
+        "keywords": ["AI", "Barrett's esophagus", "HAII", "artificial intelligence", "endoscopy"],
+        "subject_areas": [
+            {
+                "name": "Endoscopy",
+                "level": 2
+            },
+            {
+                "name": "Artificial intelligence",
+                "level": 1
+            },
+            {
+                "name": "Esophagus",
+                "level": 2
+            },
+            {
+                "name": "Barrett's esophagus",
+                "level": 4
+            }
+        ],
+        "authors": [
+            {
+                "name": "David Roser",
+                "affiliation_principale": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany."
+                
+            },
+            {
+                "name": "Michael Meinikheim",
+                "affiliation_principale": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany."
+            },
+            {
+                "name": "Anna Muzalyova",
+                "affiliation_principale": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany."
+            },
+            {
+                "name": "Robert Mendel",
+                "affiliation_principale": "Regensburg Medical Image Computing (ReMIC), Ostbayerische Technische Hochschule Regensburg Regensburg Germany."
+            },
+            {
+                "name": "Christoph Palm",
+                "affiliation_principale": "Regensburg Medical Image Computing (ReMIC), Ostbayerische Technische Hochschule Regensburg Regensburg Germany."
+            },
+            {
+                "name": "Andreas Probst",
+                "affiliation_principale": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany."
+            },
+            {
+                "name": "Sandra Nagl",
+                "affiliation_principale": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany."
+            },
+            {
+                "name": "Markus W Scheppach",
+                "affiliation_principale": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany."
+            },
+            {
+                "name": "Christoph Römmele",
+                "affiliation_principale": "Department of Internal Medicine I University Hospital Ulm Ulm Germany"
+            },
+            {
+                "name": "Elisabeth Schnoy",
+                "affiliation_principale": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany."
+            },
+            {
+                "name": "Nasim Parsa",
+                "affiliation_principale": "Division of Gastroenterology and Hepatology Mayo Clinic Scottsdale USA.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Division of Gastroenterology and Hepatology Mayo Clinic Scottsdale USA.",
+                        "institution_2": "Satisfai Health Vancouver Canada."
+                    }
+                ]
+            },
+            {
+                "name": "Michael F Byrne",
+                "affiliation_principale": "Satisfai Health Vancouver Canada.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Satisfai Health Vancouver Canada.",
+                        "institution_2": "Division of Gastroenterology, Vancouver General Hospital Vancouver Canada."
+                    }
+                ]
+            },
+            {
+                "name": "Helmut Messmann",
+                "affiliation_principale": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany."
+            },
+            {
+                "name": "Alanna Ebigbo",
+                "affiliation_principale": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany.",
+                        "institution_2": "Department of Medicine I St. Josef-Hospital Bochum Germany."
+                    }
+                ]
+            }
+           
+        ],
+        "affiliations": [
+            {
+                "institution": "Division of Gastroenterology and Hepatology Mayo Clinic Scottsdale USA.",
+                "country": "United States",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Satisfai Health Vancouver Canada.",
+                "country": "Canada",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Gastroenterology University Hospital Augsburg Augsburg Germany",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Regensburg Medical Image Computing (ReMIC), Ostbayerische Technische Hochschule Regensburg Regensburg Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Division of Gastroenterology, Vancouver General Hospital Vancouver Canada.",
+                "country": "Canada",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Medicine I St. Josef-Hospital Bochum Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105003997726",
+        "title": "A UK single-center pilot experience using a novel robotic inchworm colonoscopy system",
+        "publication_name": "DEN Open",
+        "doi": "10.1002/deo2.70123",
+        "publication_date": "2026-04-01",
+        "citation_count": 0,
+        "abstract": "Introduction: Colonoscopy is the gold standard investigation in the lower gastrointestinal tract. However, 75% of patients can experience pain with moderate sedation. The application of robotic technology aims to overcome difficulties faced including better utilization of rooms for advanced procedures and to achieve a complete colonoscopy in patients restricted by pain and technical challenges.",
+        "keywords": ["colonoscopy", "discomfort", "outpatients", "pain", "robotics"],
+        "subject_areas": [
+            {
+                "name": "Colonoscopy",
+                "level": 4
+            },
+            {
+                "name": "Center (category theory)",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "Jabed F Ahmed",
+                "affiliation_principale": "The Hamlyn Center Imperial College London London UK.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "The Hamlyn Center Imperial College London London UK.",
+                        "institution_2": "Gastroenterology Imperial College Healthcare NHS Trust London UK."
+                        
+                    }
+                ]
+            },
+            {
+                "name": "Sergio Coda",
+                "affiliation_principale": "Gastroenterology Barking, Havering & Redbridge University NHS Trust Ilford UK."
+            },
+            {
+                "name": "Purushothaman Premchand",
+                "affiliation_principale": "Gastroenterology Barking, Havering & Redbridge University NHS Trust Ilford UK."
+            },
+            {
+                "name": "Saswata Banerjee ",
+                "affiliation_principale": "Gastroenterology Barking, Havering & Redbridge University NHS Trust Ilford UK."
+            },
+            {
+                "name": "Nisha Patel",
+                "affiliation_principale": "Gastroenterology Imperial College Healthcare NHS Trust London UK."
+                
+            },
+            {
+                "name": "Amitabh Chakravarti",
+                "affiliation_principale": "Gastroenterology Barking, Havering & Redbridge University NHS Trust Ilford UK."
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "The Hamlyn Center Imperial College London London UK.",
+                "country": "United Kingdom",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Gastroenterology Imperial College Healthcare NHS Trust London UK.",
+                "country": "United Kingdom",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Gastroenterology Barking, Havering & Redbridge University NHS Trust Ilford UK.",
+                "country": "United Kingdom",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105001993832",
+        "title": "Automated CT Image Processing for the Diagnosis, Prediction, and Differentiation of Phenotypes in Chronic Lung Allograft Dysfunction After Lung Transplantation",
+        "publication_name": "Clinical Transplantation",
+        "doi": "10.1111/ctr.70137",
+        "publication_date": "2026-04-01",
+        "citation_count": 0,
+        "abstract": "Background: Chronic lung allograft dysfunction (CLAD) after lung transplantation is a common complication with a poor prognosis. We assessed the utility of quantitative computed tomography (CT) for the diagnosis, prediction, and discrimination of CLAD phenotypes.",
+        "keywords": ["CLAD", "LuTX", "diagnosis", "prediction"],
+        "subject_areas": [
+            {
+                "name": "Medicine",
+                "level": 0
+            },
+            {
+                "name": "Bronchiolitis obliterans",
+                "level": 4
+            },
+            {
+                "name": "Air trapping",
+                "level": 3
+            },
+            {
+                "name": "Lung transplantation",
+                "level": 3
+            },
+            {
+                "name": "Receiver operating characteristic",
+                "level": 2
+            },
+            {
+                "name": "Lung",
+                "level": 2
+            },
+            {
+                "name": "Airway",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "Stefan Kuhnert",
+                "affiliation_principale": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                        "institution_2": "Department of Internal Medicine, Universities of Giessen and Marburg Lung Center (UGMLC), Institute for Lung Health (ILH), Member of the German Center for Lung Research (DZL), Giessen, Germany."
+                    }
+                ]
+            },
+            {
+                "name": "Nermin Halim",
+                "affiliation_principale": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany."
+            },
+            {
+                "name": "Janine Sommerlad",
+                "affiliation_principale": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany."
+            },
+            {
+                "name": "Henning Gall ",
+                "affiliation_principale": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                        "institution_2": "Department of Internal Medicine, Universities of Giessen and Marburg Lung Center (UGMLC), Institute for Lung Health (ILH), Member of the German Center for Lung Research (DZL), Giessen, Germany."
+                    }
+                ]
+            },
+            {
+                "name": "Athiththan Yogeswaran",
+                "affiliation_principale": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                        "institution_2": "Department of Internal Medicine, Universities of Giessen and Marburg Lung Center (UGMLC), Institute for Lung Health (ILH), Member of the German Center for Lung Research (DZL), Giessen, Germany."
+                    }
+                ]
+            },
+            {
+                "name": "Fritz C Roller",
+                "affiliation_principale": "Department of Radiology, Justus-Liebig-University Giessen, Universities of Giessen and Marburg Lung Center (UGMLC), Giessen, Germany."
+            },
+            {
+                "name": "Gabriele Krombach",
+                "affiliation_principale": "Department of Radiology, Justus-Liebig-University Giessen, Universities of Giessen and Marburg Lung Center (UGMLC), Giessen, Germany."
+            },
+            {
+                "name": "Martin Reichert",
+                "affiliation_principale": "Department of General, Visceral, Thoracic and Transplant Surgery, University Hospital Giessen, Justus-Liebig-University Giessen, Giessen, Germany."
+            },
+            {
+                "name": "Ingolf Askevold",
+                "affiliation_principale": "Department of General, Visceral, Thoracic and Transplant Surgery, University Hospital Giessen, Justus-Liebig-University Giessen, Giessen, Germany."
+            },
+            {
+                "name": "Andreas Hecker",
+                "affiliation_principale": "Department of General, Visceral, Thoracic and Transplant Surgery, University Hospital Giessen, Justus-Liebig-University Giessen, Giessen, Germany."
+               
+            },
+            {
+                "name": "Christian Koch",
+                "affiliation_principale": "Department of Anesthesiology, Operative Intensive Care and Pain Medicine, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany."
+            },
+            {
+                "name": "Werner Seeger",
+                "affiliation_principale": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                        "institution_2": "Department of Internal Medicine, Universities of Giessen and Marburg Lung Center (UGMLC), Institute for Lung Health (ILH), Member of the German Center for Lung Research (DZL), Giessen, Germany."
+                    }
+                ]
+            },
+            {
+                "name": "Matthias Hecker",
+                "affiliation_principale": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                        "institution_2": "Department of Internal Medicine, Universities of Giessen and Marburg Lung Center (UGMLC), Institute for Lung Health (ILH), Member of the German Center for Lung Research (DZL), Giessen, Germany."
+                    }
+                ]
+            },
+            {
+                "name": "Oliver Weinheimer ",
+                "affiliation_principale": "Department of Diagnostic and Interventional Radiology, University Hospital of Heidelberg, Heidelberg, Germany.",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "Department of Diagnostic and Interventional Radiology, University Hospital of Heidelberg, Heidelberg, Germany.",
+                        "institution_2": "Translational Lung Research Center Heidelberg (TLRC), German Center for Lung Research (DZL), University of Heidelberg, Heidelberg, Germany."
+                    }
+                ]
+            },
+            {
+                "name": "Konstantin Mayer",
+                "affiliation_principale": "Department of Pulmonology and Sleep Medicine, ViDia Clinics, Karlsruhe, Germany."
+            }],
+                
+        "affiliations": [
+            {
+                "institution": "Department of Internal Medicine II, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Internal Medicine, Universities of Giessen and Marburg Lung Center (UGMLC), Institute for Lung Health (ILH), Member of the German Center for Lung Research (DZL), Giessen, Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Radiology, Justus-Liebig-University Giessen, Universities of Giessen and Marburg Lung Center (UGMLC), Giessen, Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of General, Visceral, Thoracic and Transplant Surgery, University Hospital Giessen, Justus-Liebig-University Giessen, Giessen, Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Anesthesiology, Operative Intensive Care and Pain Medicine, University Hospital Giessen and Marburg, Justus-Liebig-University Giessen, Giessen, Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Pulmonology and Sleep Medicine, ViDia Clinics, Karlsruhe, Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Diagnostic and Interventional Radiology, University Hospital of Heidelberg, Heidelberg, Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Translational Lung Research Center Heidelberg (TLRC), German Center for Lung Research (DZL), University of Heidelberg, Heidelberg, Germany.",
+                "country": "Germany",
+                "scopus_affiliation_id": null
+            }
+            
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009339401",
+        "title": "Model distillation driven machine learning for automatic microstructure detection and segmentation",
+        "publication_name": "Journal of Materials Science and Technology",
+        "doi": "10.1016/j.jmst.2025.04.045",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract": "Microstructure, the internal arrangement of a material’s components, is a key determinant of its performance. Accurate microstructure analysis is essential for understanding material properties and identifying defects. Traditional manual methods are often time-consuming, while current machine learning models for microstructure segmentation require extensive labeled data and often struggle to generalize across different materials. To address these challenges, we propose the Self-annotated and Distilled U-Net (SDU-Net) framework, a versatile approach for microstructure segmentation that doesn’t require pre-existing labeled data. SDU-Net utilizes the Segment Anything Model (SAM) as a teacher model to generate initial pseudo labels for microstructure image elements through a two-step clustering process. These labels are then refined, enabling SDU-Net to learn general features and handle tasks with well-defined labels. Model distillation and preprocessing techniques within SDU-Net provide high-quality pseudo labels that guide and accelerate the training of a U-Net student model. This approach overcomes the data specificity limitations of the teacher model, significantly improving both accuracy and inference speed. By delivering precise and efficient segmentation across diverse microstructure tasks, SDU-Net offers a new paradigm for using foundation model distillation in image segmentation and demonstrates immense potential for advancing material characterization and personalized microstructural analysis.",
+        "keywords": [],
+        "subject_areas": [
+            {
+                "name": "Distillation",
+                "level": 2
+            },
+            {
+                "name": "Segmentation",
+                "level": 2
+            },
+            {
+                "name": "Artificial intelligence",
+                "level": 1
+            },
+            {
+                "name": "Microstructure",
+                "level": 2
+            },
+            {
+                "name": "Computer science",
+                "level": 0
+            }
+        ],
+        "authors": [
+            {
+                "name": "Zhiwei Zheng",
+                "affiliation_principale": "School of Materials Science and Engineering, University of Shanghai for Science and Technology, Shanghai 200082, China"
+                
+            },
+            {
+                "name": "Xuezheng Yue",
+                "affiliation_principale": "School of Materials Science and Engineering, University of Shanghai for Science and Technology, Shanghai 200082, China"
+            },
+            {
+                "name": "Hao Wang",
+                "affiliation_principale": "Institute of Metal Research, Chinese Academy of Sciences, Shenyang 110016, China"
+            }
+            
+           
+        ],
+        "affiliations": [
+            {
+                "institution": "School of Materials Science and Engineering, University of Shanghai for Science and Technology, Shanghai 200082, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Institute of Metal Research, Chinese Academy of Sciences, Shenyang 110016, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009338490",
+        "title": "Geometric feature-based machine learning-assisted exploration of ort-M2B2 structures for room-temperature hydrogen storage",
+        "publication_name": "Journal of Materials Science and Technology",
+        "doi": "10.1016/j.jmst.2025.04.060",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract": "The quest for efficient and stable solid-state hydrogen storage materials at room temperature remains a formidable challenge. This work presents a machine learning (ML)-guided framework to systematically evaluate the hydrogen storage performance of orthorhombic MBene (ort-MBene) materials. A comprehensive set of 18 ort-MBenes was investigated using density functional theory (DFT), revealing a strong correlation between their geometric characteristics and the charge transfer of the transition metals. Through this integrated ML-DFT approach, five promising MBene structures—Ti2B2, Cr2B2, Mn2B2, Zr2B2, and Hf2B2—were identified, exhibiting exceptional hydrogen adsorption capacities with preferential adsorption occurring at two bridge sites. The analysis of feature importance and Shapley additive explanations revealed that structural parameters such as the ratio of lattice constants (b/a) and the length of bonds (ΔL) were critical in determining adsorption stability, accounting for 71% of the variance in adsorption energy (Eav). Crucially, Ti2B2 demonstrates room-temperature viability: AIMD simulations confirm rapid hydrogen release (3.27 wt% within 0.5 ps) at 300–400 K. The results show that this ML-DFT framework can effectively accelerate the discovery of novel hydrogen storage materials, advance the fundamental design principles of MBene-based hydrogen adsorption materials, and serve as a valuable tool for future developments in the field of solid-state hydrogen storage.",
+        "keywords": [],
+        "subject_areas": [
+            {
+                "name": "Feature (linguistics)",
+                "level": 2
+            },
+            {
+                "name": "Hydrogen storage",
+                "level": 3
+            }
+        ],
+        "authors": [
+            {
+                "name": "Tiren Peng",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Zhikai Gao",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Zhiguo Wang",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Xi Sun",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Hang Zhang",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Yuhang Zhou",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Zishan Luo",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Zepeng Jia",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Pei Song",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Sen Lu",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Hong Cui",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Weizhi Tian",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Rong Feng",
+                "affiliation_principale": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "affiliation_multiples": [
+                    {
+                        "institution_1": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                        "institution_2": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China"
+                    }
+                ]
+            },
+            {
+                "name": "Lingxia Jin",
+                "affiliation_principale": "Shaanxi Key Laboratory of Catalysis, College of Chemical & Environment Science, Shaanxi University of Technology, Hanzhong 723001, China"
+               
+            },
+            {
+                "name": "Hongkuan Yuan",
+                "affiliation_principale": "School of Physical Science and Technology, Southwest University, Chongqing 400715, China"
+            }
+
+        ],
+        "affiliations": [
+            {
+                "institution": "School of Mechanical Engineering, Shaanxi University of Technology, Hanzhong 723001, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Shaanxi Key Laboratory of Industrial Automation, Shaanxi University of Technology, Hanzhong 723001, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Shaanxi Key Laboratory of Catalysis, College of Chemical & Environment Science, Shaanxi University of Technology, Hanzhong 723001, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "School of Physical Science and Technology, Southwest University, Chongqing 400715, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009637201",
+        "title": "A Hybrid Ensemble Framework for Smart Irrigation: Optimizing Water Management in Precision Agriculture",
+        "publication_name": "International Journal of Engineering, Transactions B: Applications",
+        "doi": "10.5829/ije.2026.39.03c.12",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract": "Efficient water management is a critical challenge in precision agriculture, where traditional irrigation systems often rely on static schedules or conventional machine learning models with limited adaptability. These approaches struggle to balance accuracy, efficiency, and scalability, leading to suboptimal water distribution and resource usage. This research addresses these limitations by proposing an ensemble-based intelligent irrigation framework that integrates stacking models and a novel voting layer to enhance predictive accuracy, adaptability, and scalability. The methodology involves combining standalone machine learning algorithms, including Decision Tree, Random Forest, XGBoost, and Gradient Boost, with ensemble techniques such as stacking and voting. Additionally, a Long Short-Term Memory (LSTM) model is implemented to determine irrigation levels based on different crop types, providing further verification of the irrigation predictions. The framework prioritizes critical features like soil moisture, crop type, and growth stage to predict irrigation needs dynamically. Experimental evaluation on the Crop Irrigation Scheduling dataset demonstrates the model's effectiveness, achieving 99% accuracy—significantly outperforming other stand alone (best=96%) and ensemble approaches (best=95%). Compared to existing research and algorithms, the proposed model offers a transformative shift from static to adaptive irrigation strategies, providing a scalable and efficient solution for sustainable water management in agriculture.",
+        "keywords": ["Smart Irrigation" , "Precision Agriculture" , "Hybrid Model" , "Ensemble Methods",  "Irrigation Level"],
+        "subject_areas": [
+            {
+                "name": "Precision agriculture",
+                "level": 3
+            },
+            {
+                "name": "Agriculture",
+                "level": 2
+            },
+            {
+                "name": "Irrigation",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "M. Bastam",
+                "affiliation_principale": "Department of Computer Engineering, University of Mazandaran, Babolsar, Iran"
+               
+            },
+            {
+                "name": "D. Hashem Majeed",
+                "affiliation_principale": "Department of Computer Engineering, University of Mazandaran, Babolsar, Iran"
+            },
+            {
+                "name": "M. Babagoli",
+                "affiliation_principale": "Department of Computer Engineering, University of Mazandaran, Babolsar, Iran"
+            }
+           
+        ],
+        "affiliations": [
+            {
+                "institution": "Department of Computer Engineering, University of Mazandaran, Babolsar, Iran",
+                "country": "Iran",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009641388",
+        "title": "An Algorithm to Process Big Data of Remote Technical Condition Assessment System for Mining Machines",
+        "publication_name": "International Journal of Engineering, Transactions B: Applications",
+        "doi": "10.5829/ije.2026.39.03c.05",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract": "In the context of the development and integration of highly automated vehicles into the transport systems of mining enterprises, it is essential to maintain up-to-date information on the technical condition of mining equipment. An analytical model has been developed to predict the condition of robotic mining systems by processing data received from the equipment in real time. To enable remote monitoring, an algorithm has been proposed that performs automated multi-parameter diagnostics by detecting patterns in the behavior of critical operational parameters. This algorithm estimates the remaining service life and identifies failures or non-operational states in specific machine components. Additionally, the Hooke and Jeeves pattern search method has been applied to determine the number of critical parameters of mining machines. Experimental research was conducted to evaluate the operating parameters of the power unit. A technical solution has also been introduced—an automated system for integrating vehicles with the transport infrastructure—which enhances the functional capabilities of mining equipment. The implementation of this integrated approach to remote diagnostics allows for forecasting changes in equipment condition during operation and contributes to improve safety and efficiency of transport processes.",
+        "keywords": ["remote diagnostics" , "highly automated vehicle" , "multi-parameter control" , "intelligent transport system"],
+        "subject_areas": [
+            {
+                "name": "Process (computing)",
+                "level": 2
+            },
+            {
+                "name": "Computer science",
+                "level": 0
+            },
+            {
+                "name": "Big data",
+                "level": 2
+            },
+            {
+                "name": "Data mining",
+                "level": 1
+            }
+        ],
+        "authors": [
+            {
+                "name": "R. N. Safiullin",
+                "affiliation_principale": "Department of Transport and Technological Processes and Machines Saint Petersburg Mining University, Saint Petersburg, Russia"
+            },
+            {
+                "name": "A. F. Zalyubovskiy",
+                "affiliation_principale": "Department of Basic Scientific Competence Saint Petersburg Mining University, Saint Petersburg, Russia"
+            },
+            {
+                "name": "R. R. Safiullin",
+                "affiliation_principale": "Department of Transport and Technological Processes and Machines Saint Petersburg Mining University, Saint Petersburg, Russia"
+            },
+            {
+                "name": "K. V. Sorokin",
+                "affiliation_principale": "Department of Transport and Technological Processes and Machines Saint Petersburg Mining University, Saint Petersburg, Russia"
+            },
+            {
+                "name": "S. Y. Avksentiev",
+                "affiliation_principale": "Department of Transport and Technological Processes and Machines Saint Petersburg Mining University, Saint Petersburg, Russia"
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Department of Transport and Technological Processes and Machines Saint Petersburg Mining University, Saint Petersburg, Russia",
+                "country": "Russian Federation",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Basic Scientific Competence Saint Petersburg Mining University, Saint Petersburg, Russia",
+                "country": "Russian Federation",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009636125",
+        "title": "AI-Driven Strategies for Supply Chain Resilience: A Review of Challenges and Solutions During Pandemics",
+        "publication_name": "International Journal of Engineering, Transactions B: Applications",
+        "doi": "10.5829/ije.2026.39.03c.03",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract": "The COVID-19 pandemic exposed critical vulnerabilities in global supply chains, underscoring the urgent need for adaptive, data-driven strategies. While Artificial Intelligence (AI) and Machine Learning (ML) are recognized as enablers of resilience, existing literature lacks a systematic synthesis of their pandemic-specific applications across industries. This review addresses this gap by analyzing how AI/ML technologies mitigated disruptions, their sector-specific effectiveness, and implementation challenges. Through a systematic examination of available studies, we evaluate applications spanning blockchain-enabled traceability in healthcare supply chains to deep learning models for demand volatility in retail. Key contributions include: (1) a Resilience-Adaptation Framework aligning AI/ML solutions with disruption severity and organizational agility, (2) empirical evidence of AI/ML’s role in enhancing transparency and reducing bottlenecks in critical sectors like pharmaceuticals, and (3) identification of ethical risks, including biases in crisis-driven decision-making. The study further proposes integrating AI/ML with IoT and digital twins to future-proof supply chains against systemic shocks. By consolidating fragmented insights and offering strategic pathways, this review advances scholarly discourse and equips practitioners with actionable strategies to transform supply chains into proactive, crisis-ready systems.",
+        "keywords": ["Supply Chain Management",  "COVID-19" , "Artificial Intelligence" , "Machine Learning" , "Disruption Management"],
+        "subject_areas": [
+            {
+                "name": "Resilience (materials science)",
+                "level": 2
+            },
+            {
+                "name": "Pandemic",
+                "level": 5
+            },
+            {
+                "name": "Supply chain",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "A. Salehi",
+                "affiliation_principale": "Department of Industrial Engineering, Sharif University of Technology, Tehran, Iran"
+            },
+            {
+                "name": "A. Babaei ",
+                "affiliation_principale": "Department of Industrial Engineering, Information Technology Engineering Group, K. N. Toosi University of Technology, Tehran, Iran"
+            },
+            {
+                "name": "H. Hamidi",
+                "affiliation_principale": "Department of Industrial Engineering, Information Technology Engineering Group, K. N. Toosi University of Technology, Tehran, Iran"
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Department of Industrial Engineering, Information Technology Engineering Group, K. N. Toosi University of Technology, Tehran, Iran",
+                "country": "Iran",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Industrial Engineering, Sharif University of Technology, Tehran, Iran",
+                "country": "Iran",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009642923",
+        "title": "Deep Learning- based Smart Traffic Prediction for Enhanced Quality of Service in Software-defined Networking",
+        "publication_name": "International Journal of Engineering, Transactions B: Applications",
+        "doi": "10.5829/ije.2026.39.03c.14",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract":"Software-defined networking (SDN) separates the control and data planes that utilizes a centralized controller for efficient management and control. By collecting traffic flow attributes through the southbound interface, SDN enables flexible packet forwarding. However, high traffic volumes in large-scale dynamic networks, such as data centers, can cause congestion, packet loss, and delays. Real-time traffic forecasting is essential to mitigate these issues but it requires capturing complex spatiotemporal relationships which traditional models struggle to achieve. This paper addresses these challenges by extending an SDN dataset using traffic traces from a real-world network and introducing a novel hybrid traffic prediction model that combines long short-term memory (LSTM) and gradient boost regression (GBR) for accurate traffic prediction in SDN environments. This study creates a dataset with complex models for classification and regression. The proposed model predicts network throughput based on four critical routing metrics: hop count, latency, packet loss, and queue length. The predictions are utilized within a smart selection protocol, namely the adaptive selection protocol (ASP), to dynamically adjust routing decisions to significantly enhance the overall network performance. Simulation results demonstrate that the proposed LSTM-GBR model achieves an accuracy score of 0.996 for predicting throughput values while reducing congestion and latency and improving throughput by 39% and 200% when integrating the prediction process with the ASP technique compared to the traditional prediction methods. Implemented using Mininet with Python, the proposed approach demonstrates significant improvement in network efficiency and scalability, offering robust solutions for real-time traffic management in SDN environments.",
+        "keywords": ["Traffic Prediction Model",  "Real Traffic",  "Software-defined Network" , "Deep Learning" , "Data Center" , "Throughput"],
+        "subject_areas": [
+            {
+                "name": "Software-defined networking",
+                "level": 2
+            },
+            {
+                "name": "Computer science",
+                "level": 0
+            },
+            {
+                "name": "Deep learning",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "A. Mahdi",
+                "affiliation_principale": "University of Samarra, Samarra, Iraq"
+            },
+            {
+                "name": "A. Al Saadi",
+                "affiliation_principale": "University of Technology, Baghdad, Iraq"
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "University of Technology, Baghdad, Iraq",
+                "country": "Iraq",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "University of Samarra, Samarra, Iraq",
+                "country": "Iraq",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009642096",
+        "title": "Determining the Endurance Limit of Oil and Gas Steels Based on Software-assisted Indentation Testing Results",
+        "publication_name": "International Journal of Engineering, Transactions B: Applications",
+        "doi": "10.5829/ije.2026.39.03c.09",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract": "This study presents a new approach to determine the endurance limit of steels used in oil and gas pipelines through software-assisted indentation testing. The method involves analyzing the results of static indentation into the surface of the pipe wall or a metallic sample. A relationship has been established for calculating the endurance limit based on the true strength characteristics of the material, which is further simplified to express the endurance limit as a linear function of the tensile strength and relative reduction in area. Regression equations have been obtained for pipeline steels in general and specifically for steel grade 09G2S. The established linear relationship, based on data analysis for a wide range of structural steels, demonstrated a high degree of correlation (correlation coefficient r2=0.92−0.96), allowing for the recommendation of a two-parameter model for assessing the ultimate strength in engineering calculations. This model significantly simplifies the process of determining the cyclic durability of structural elements without the need for labor-intensive fatigue testing. A new method for assessing the ultimate strength of pipe steels, based on software-assisted indentation testing, has also been justified, showing high efficiency and accuracy (relative error compared to the standard method is less than 5 %). The results of the study are significant for enhancing the reliability and safety of equipment operation in the oil and gas industry. Future work is expected to expand the applicability of the proposed model and integrate machine learning methods to improve the accuracy of predicting the mechanical properties of materials.",
+        "keywords": ["Pipelines",  "Non-destructive Diagnostics" , "Ultimate Tensile Strength"  ,"Relative Reduction of Area"  ,"True Fracture Stress"  ,"Intrinsic Strength Properties"],
+        "subject_areas": [
+            {
+                "name": "Indentation",
+                "level": 2
+            },
+            {
+                "name": "Software",
+                "level": 2
+            },
+            {
+                "name": "Limit (mathematics)",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "A. M. Shchipachev",
+                "affiliation_principale": "Department of Oil and Gas Transportation and Storage, Empress Catherine II Saint Petersburg Mining University, Saint Petersburg, Russia"
+            },
+            {
+                "name": "A. I. Alekhin",
+                "affiliation_principale": "Department of Oil and Gas Transportation and Storage, Empress Catherine II Saint Petersburg Mining University, Saint Petersburg, Russia"
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Department of Oil and Gas Transportation and Storage, Empress Catherine II Saint Petersburg Mining University, Saint Petersburg, Russia",
+                "country": "Russian Federation",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105007519589",
+        "title": "Artificial neural network based stamping process design for three-point bending 基于人工神经网络的三点弯冲压工艺设计",
+        "publication_name": "Acta Mechanica Sinica/Lixue Xuebao",
+        "doi": "10.1007/s10409-025-24895-x",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract": "This research encompasses three-point bending based on artificial neural networks (ANNs) for a simple accurate process design. Uniaxial tensile tests are carried out for 22 steel and aluminum sheet metals with different thicknesses to characterize their mechanical properties, such as the Young’s modulus, yield stress, strength, strain hardening, etc. Approximately 20–30 three-point bending tests are conducted for each sheet metal with different gaps and punch strokes to obtain different bending angles before and after spring-back ranging from 60° to 165°. The angles after spring-back are modeled by an ANN as the output. The inputs for the ANN model include the mechanical properties obtained from uniaxial tensile tests, as well as gap and punch stroke used in three-point bending. The angles after spring-back predicted by the ANN model trained by 22 materials are compared with experimental results to evaluate its performance. The comparison shows that the trained ANN model can precisely predict the angle after spring-back with a maximum error of less than 3.7%. The trained ANN model is also tested for unseen gap and stroke, to design the processing parameters in three-point bending of advanced high-strength steel (DP980) and an aluminum alloy (AA6K21-T4). The application demonstrates that the trained ANN model can design the process parameters with high accuracy even for unseen data. This study shows that the ANN model is strongly suggested to be used in process and tool design/optimization of metal forming processes to achieve high accuracy and generalizability.",
+        "keywords": ["Spring-back", "Three-point  bending",  "Artificial  neural  network",  "Machine  learning "],
+        "subject_areas": [
+            {
+                "name": "Artificial neural network",
+                "level": 2
+            },
+            {
+                "name": "Stamping",
+                "level": 2
+            },
+            {
+                "name": "Bending",
+                "level": 2
+            },
+            {
+                "name": "Computer science",
+                "level": 0
+            },
+            {
+                "name": "Process (computing)",
+                "level": 2
+            },
+            {
+                "name": "Point (geometry)",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "Thamer Sami Alhalaybeh",
+                "affiliation_principale": "School of  Mechanical Engineering, Xi’an  Jiao Tong University, Xi’an 710049, China"
+            },
+            {
+                "name": "Yilihaer Muhamaiti",
+                "affiliation_principale": "School of  Mechanical Engineering, Xi’an  Jiao Tong University, Xi’an 710049, China"
+            },
+            {
+                "name": "Hongchun Shang",
+                "affiliation_principale": "Xi'an Institute  of Electromechanical Information  Technology, Xi'an 710049,  China"
+            },
+            {
+                "name": "Liucheng Zhou",
+                "affiliation_principale": "National Key  Lab of Aerospace  Power System and Plasma  Technology, Air  Force Engineering University, Xi'an 710038,  China"
+            },
+            {
+                "name": "Xiaoqing Liang",
+                "affiliation_principale": "National Key  Lab of Aerospace  Power System and Plasma  Technology, Air  Force Engineering University, Xi'an 710038,  China"
+            },
+            {
+                "name": "Yanshan Lou",
+                "affiliation_principale": "School of  Mechanical Engineering, Xi'an  Jiao Tong University, Xi'an 710049, China"
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "School of  Mechanical Engineering, Xi'an  Jiao Tong University, Xi'an 710049, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Xi'an Institute  of Electromechanical Information  Technology, Xi'an 710049,  China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "National Key  Lab of Aerospace  Power System and Plasma  Technology, Air  Force Engineering University, Xi'an 710038,  China ",
+                "country": "China",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009594473",
+        "title": "On semi-supervised estimation using exponential tilt mixture models",
+        "publication_name": "Journal of Statistical Planning and Inference",
+        "doi": "10.1016/j.jspi.2025.106314",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract": "Consider a semi-supervised setting with a labeled dataset of binary responses and predictors and an unlabeled dataset with only the predictors. Logistic regression is equivalent to an exponential tilt model in the labeled population. For semi-supervised estimation of regression coefficients in logistic regression, we develop further analysis and understanding of a statistical approach using exponential tilt mixture (ETM) models and maximum nonparametric likelihood estimation, while allowing that the class proportions may differ between the unlabeled and labeled data. We derive asymptotic properties of ETM-based estimation and demonstrate improved efficiency over supervised logistic regression in a random sampling setup and an outcome-stratified sampling setup previously used. Moreover, we reconcile such efficiency improvement with the existing semiparametric efficiency theory when the class proportions in the unlabeled and labeled data are restricted to be the same. We also provide a simulation study to numerically illustrate our theoretical findings.",
+        "keywords": ["Semi-supervised learning","Exponential tilt mixture model","Maximum likelihood estimation","Logistic regression","Asymptotic efficiency"],
+        "subject_areas": [
+            {
+                "name": "Mathematics",
+                "level": 0
+            },
+            {
+                "name": "Estimation",
+                "level": 2
+            },
+            {
+                "name": "Applied mathematics",
+                "level": 1
+            }
+        ],
+        "authors": [
+            {
+                "name": "Ye Tian",
+                "affiliation_principale": "Department of Statistics, Rutgers University, Piscataway, NJ 08854, United States of Americas"
+            },
+            {
+                "name": "Xinwei Zhang",
+                "affiliation_principale": "Department of Biostatistics, New York University, New York, NY 10003, United States of America"
+            },
+            {
+                "name": "Zhiqiang Tan",
+                "affiliation_principale": "Department of Statistics, Rutgers University, Piscataway, NJ 08854, United States of Americas"
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Department of Statistics, Rutgers University, Piscataway, NJ 08854, United States of Americas",
+                "country": "United States",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Department of Biostatistics, New York University, New York, NY 10003, United States of America",
+                "country": "United States",
+                "scopus_affiliation_id": null
+            }
+        ]
+    },
+    {
+        "source": "Scopus",
+        "scopus_id": "105009032679",
+        "title": "Limit results for estimation of connectivity matrix in multi-layer stochastic block models",
+        "publication_name": "Journal of Statistical Planning and Inference",
+        "doi": "10.1016/j.jspi.2025.106313",
+        "publication_date": "2026-03-01",
+        "citation_count": 0,
+        "abstract": "Multi-layer networks arise naturally in various domains including biology, finance and sociology, among others. The multi-layer stochastic block model (multi-layer SBM) is commonly used for community detection in the multi-layer networks. Most of current literature focuses on statistical consistency of community detection methods under multi-layer SBMs. However, the asymptotic distributional properties are also indispensable which play an important role in statistical inference. In this work, we aim to study the estimation and asymptotic properties of the layer-wise scaled connectivity matrices in the multi-layer SBM. We study and analyze a computationally tractable method for estimating the scaled connectivity matrices. Under the multi-layer SBM and its variant multi-layer degree-corrected SBM, we establish the asymptotic normality of the estimated matrices under mild conditions, which can be used for interval estimation and hypothesis testing. Simulations show the superior performance of proposed method over existing methods in two considered statistical inference tasks. We apply the method to a real dataset and obtain interpretable results. In addition, we develop a moment estimator for the non-scaled connectivity matrices and study its asymptotic properties.",
+        "keywords": [],
+        "subject_areas": [
+            {
+                "name": "Mathematics",
+                "level": 0
+            },
+            {
+                "name": "Stochastic block model",
+                "level": 3
+            },
+            {
+                "name": "Limit (mathematics)",
+                "level": 2
+            },
+            {
+                "name": "Block (permutation group theory)",
+                "level": 2
+            },
+            {
+                "name": "Estimation",
+                "level": 2
+            }
+        ],
+        "authors": [
+            {
+                "name": "Wenqing Su",
+                "affiliation_principale": "Department of Mathematical Sciences, Tsinghua University, Beijing, 100084, China"
+            },
+            {
+                "name": "Xiao Guo",
+                "affiliation_principale": "Center for Modern Statistics, School of Mathematics, Northwest University, Xi’an, 710127, Shaanxi, China"
+            },
+            {
+                "name": "Ying Yang",
+                "affiliation_principale": "Department of Mathematical Sciences, Tsinghua University, Beijing, 100084, China"
+            }
+        ],
+        "affiliations": [
+            {
+                "institution": "Department of Mathematical Sciences, Tsinghua University, Beijing, 100084, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            },
+            {
+                "institution": "Center for Modern Statistics, School of Mathematics, Northwest University, Xi’an, 710127, Shaanxi, China",
+                "country": "China",
+                "scopus_affiliation_id": null
+            }
+        ]
+    }
+]
